@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imperial City RP</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins, sans-serif;background:#05070f;color:white}
+header{position:fixed;width:100%;top:0;background:rgba(10,15,30,.9);backdrop-filter:blur(8px);z-index:1000}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 40px}
+.logo{font-family:Orbitron;font-size:22px;letter-spacing:2px}
+nav a{margin-left:20px;text-decoration:none;color:white;font-weight:600;cursor:pointer}
+nav a:hover{color:#33aaff}
+.page{display:none;padding-top:90px}
+.active{display:block}
+.hero{height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle at top,#162447,#05070f)}
+.hero h1{font-family:Orbitron;font-size:60px;margin:0}
+.hero p{opacity:.8}
+.btn{margin-top:25px;padding:14px 30px;border-radius:6px;background:linear-gradient(90deg,#1fa2ff,#33d4ff);text-decoration:none;color:white;font-weight:600}
+.section{padding:80px 20px;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#0c1328;padding:25px;border-radius:10px;border:1px solid rgba(255,255,255,.05)}
+.card:hover{box-shadow:0 0 20px rgba(0,140,255,.3)}
+footer{background:#070b18;text-align:center;padding:30px;margin-top:60px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:12px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left}
+.panel{background:#0c1328;padding:30px;border-radius:10px}
+input,button{padding:10px;border:none;border-radius:5px;margin-top:10px}
+button{background:#1fa2ff;color:white;font-weight:bold}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">IMPERIAL CITY</div>
+<nav>
+<a onclick="openPage('home')">Início</a>
+<a onclick="openPage('cidade')">Cidade</a>
+<a onclick="openPage('regras')">Regras</a>
+<a onclick="openPage('faccoes')">Facções</a>
+<a onclick="openPage('policia')">Polícia</a>
+<a onclick="openPage('ranking')">Ranking</a>
+<a onclick="openPage('admin')">Admin</a>
+</nav>
+</div>
+</header>
+
+<!-- HOME -->
+<div id="home" class="page active">
+<div class="hero">
+<h1>Imperial City RP</h1>
+<p>Servidor de GTA RP focado em realismo e diversão</p>
+<a class="btn" href="#">Entrar no Discord</a>
+</div>
+</div>
+
+<!-- CIDADE -->
+<div id="cidade" class="page">
+<div class="section">
+<h2>A Cidade</h2>
+<div class="grid">
+<div class="card"><h3>Economia Realista</h3><p>Sistema de empregos, empresas e comércio.</p></div>
+<div class="card"><h3>Histórias Únicas</h3><p>Cada jogador cria sua própria história.</p></div>
+<div class="card"><h3>Eventos</h3><p>Eventos frequentes e operações policiais.</p></div>
+</div>
+</div>
+</div>
+
+<!-- REGRAS -->
+<div id="regras" class="page">
+<div class="section">
+<h2>Regras Principais</h2>
+<div class="grid">
+<div class="card"><h3>Valorize a Vida</h3><p>Seu personagem deve agir realisticamente.</p></div>
+<div class="card"><h3>Sem Metagaming</h3><p>Não use informações externas no RP.</p></div>
+<div class="card"><h3>Sem RDM</h3><p>Não matar sem motivo dentro do RP.</p></div>
+<div class="card"><h3>Respeito</h3><p>Respeite todos os jogadores.</p></div>
+</div>
+</div>
+</div>
+
+<!-- FACCOES -->
+<div id="faccoes" class="page">
+<div class="section">
+<h2>Facções</h2>
+<div class="grid">
+<div class="card"><h3>Máfia</h3><p>Controle de negócios ilegais.</p></div>
+<div class="card"><h3>Gangues</h3><p>Disputa territorial.</p></div>
+<div class="card"><h3>Cartéis</h3><p>Tráfico e grandes operações.</p></div>
+</div>
+</div>
+</div>
+
+<!-- POLICIA -->
+<div id="policia" class="page">
+<div class="section">
+<h2>Departamento de Polícia</h2>
+<div class="grid">
+<div class="card"><h3>Patrulhamento</h3><p>Proteção dos cidadãos.</p></div>
+<div class="card"><h3>Investigação</h3><p>Casos complexos e crimes organizados.</p></div>
+<div class="card"><h3>Operações</h3><p>Ações contra facções.</p></div>
+</div>
+</div>
+</div>
+
+<!-- RANKING -->
+<div id="ranking" class="page">
+<div class="section">
+<h2>Ranking de Jogadores</h2>
+<table class="table">
+<tr><th>#</th><th>Jogador</th><th>Dinheiro</th><th>Nível</th></tr>
+<tr><td>1</td><td>PlayerOne</td><td>$500000</td><td>50</td></tr>
+<tr><td>2</td><td>PlayerTwo</td><td>$420000</td><td>45</td></tr>
+<tr><td>3</td><td>PlayerThree</td><td>$350000</td><td>40</td></tr>
+</table>
+</div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="admin" class="page">
+<div class="section">
+<h2>Painel Administrativo</h2>
+<div class="panel">
+<label>Usuário</label><br>
+<input type="text" placeholder="Admin"><br>
+<label>Senha</label><br>
+<input type="password" placeholder="Senha"><br>
+<button>Entrar</button>
+<p style="opacity:.7;margin-top:15px">Painel exemplo. Conecte com banco de dados para uso real.</p>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Imperial City RP</p>
+</footer>
+
+<script>
+function openPage(id){
+let pages=document.querySelectorAll('.page')
+pages.forEach(p=>p.classList.remove('active'))
+document.getElementById(id).classList.add('active')
+window.scrollTo(0,0)
+}
+</script>
+
+<!-- FiveM Loading Screen (arquivo separado recomendado)
+Crie loading.html com vídeo ou logo animada e configure no server.cfg:
+loadscreen "loading.html"
+-->
+
+</body>
+</html>
